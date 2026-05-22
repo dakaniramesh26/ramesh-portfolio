@@ -1,0 +1,18 @@
+
+.exp-section { background: var(--bg); padding: 100px 60px; }
+.exp-box { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 44px 48px 44px 52px; max-width: 100%; width: 100%; position: relative; overflow: hidden; }
+.exp-box::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: linear-gradient(180deg, #2563EB, #0EA5E9, #7C3AED); border-radius: 4px 0 0 4px; }
+.exp-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 28px; flex-wrap: wrap; gap: 12px; }
+.exp-title-group { flex: 1; min-width: 0; }
+.exp-jobtitle { font-size: clamp(1.1rem, 3vw, 1.4rem); font-weight: 900; margin-bottom: 5px; word-break: break-word; }
+.exp-co { color: var(--accent2); font-size: clamp(0.78rem, 2vw, 0.9rem); font-weight: 700; word-break: break-word; }
+.exp-badge { padding: 6px 16px; background: rgba(37,99,235,0.1); border: 1px solid rgba(37,99,235,0.25); border-radius: 100px; color: var(--accent2); font-size: clamp(0.72rem, 2vw, 0.8rem); font-weight: 700; white-space: nowrap; align-self: flex-start; flex-shrink: 0; }
+.exp-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.exp-list li { display: flex; gap: 10px; font-size: clamp(0.82rem, 2vw, 0.9rem); color: var(--muted); line-height: 1.7; word-break: break-word; }
+.exp-list li::before { content: '▹'; color: var(--accent2); flex-shrink: 0; font-size: 0.82rem; margin-top: 3px; }
+.exp-list li strong { color: var(--text); font-weight: 700; }
+@media (max-width: 1024px) { .exp-section { padding: 80px 40px; } .exp-box { padding: 36px 36px 36px 40px; } }
+@media (max-width: 768px) { .exp-section { padding: 60px 20px; } .exp-box { padding: 28px 20px 28px 28px; border-radius: 14px; } .exp-top { flex-direction: column; gap: 10px; margin-bottom: 20px; } .exp-badge { align-self: flex-start; } .exp-list { gap: 10px; } .exp-list li { font-size: 0.82rem; gap: 8px; } }
+@media (max-width: 480px) { .exp-section { padding: 50px 16px; } .exp-box { padding: 22px 16px 22px 22px; } .exp-list li { font-size: 0.8rem; } }
+.pill {  color: #0EA5E9; border-radius: 4px; padding: 1px 6px; font-size: 14px; font-weight: 800; }
+.stat {  color: #0EA5E9; border-radius: 4px; padding: 1px 6px; font-size: 14px; font-weight: 800; }

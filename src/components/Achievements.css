@@ -1,0 +1,12 @@
+
+.ach-section { background: var(--bg); padding: 100px 60px; }
+.ach-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.ach-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 30px; transition: transform 0.25s, border-color 0.25s; position: relative; overflow: hidden; }
+.ach-card:hover { transform: translateY(-4px); border-color: rgba(37,99,235,0.3); }
+.ach-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, #2563EB, #0EA5E9); }
+.ach-icon { font-size: 1.8rem; margin-bottom: 14px; }
+.ach-num { font-size: 2.4rem; font-weight: 900; line-height: 1; margin-bottom: 8px; background: linear-gradient(135deg, #2563EB, #0EA5E9); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.ach-text { color: var(--muted); font-size: 0.85rem; line-height: 1.55; }
+@media (max-width: 1024px) { .ach-section { padding: 80px 40px; } .ach-grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 768px) { .ach-section { padding: 60px 20px; } .ach-grid { grid-template-columns: 1fr; gap: 14px; } }
+@media (max-width: 480px) { .ach-section { padding: 50px 16px; } }
